@@ -12,7 +12,7 @@ A Model Context Protocol (MCP) server for interacting with SIPp, the SIP protoco
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/sipp-mcp-server.git
+git clone https://github.com/randybritsch/sipp-mcp-server.git
 cd sipp-mcp-server
 
 # Install dependencies
@@ -503,7 +503,7 @@ Contributions are welcome! Here's how you can help:
 
 ### Reporting Issues
 
-- Use the [GitHub issue tracker](https://github.com/YOUR_USERNAME/sipp-mcp-server/issues)
+- Use the [GitHub issue tracker](https://github.com/randybritsch/sipp-mcp-server/issues)
 - Check existing issues before creating a new one
 - Include SIPp version, Node.js version, and OS details
 - Provide clear steps to reproduce any bugs
@@ -527,8 +527,8 @@ Contributions are welcome! Here's how you can help:
 
 ## Community
 
-- **Questions?** Open a [GitHub Discussion](https://github.com/YOUR_USERNAME/sipp-mcp-server/discussions)
-- **Bug Reports:** Use [GitHub Issues](https://github.com/YOUR_USERNAME/sipp-mcp-server/issues)
+- **Questions?** Open a [GitHub Discussion](https://github.com/randybritsch/sipp-mcp-server/discussions)
+- **Bug Reports:** Use [GitHub Issues](https://github.com/randybritsch/sipp-mcp-server/issues)
 - **MCP Community:** Join the [MCP Discord](https://discord.gg/modelcontextprotocol)
 
 ## Roadmap

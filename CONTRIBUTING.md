@@ -15,7 +15,7 @@ Thank you for your interest in contributing to the SIPp MCP Server! This documen
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/sipp-mcp-server.git
+git clone https://github.com/randybritsch/sipp-mcp-server.git
 cd sipp-mcp-server
 
 # Install dependencies
@@ -108,7 +108,7 @@ Update README with new installation instructions
 
 ## Questions?
 
-- Open a [GitHub Discussion](https://github.com/YOUR_USERNAME/sipp-mcp-server/discussions)
+- Open a [GitHub Discussion](https://github.com/randybritsch/sipp-mcp-server/discussions)
 - Check existing issues and discussions first
 - Be respectful and constructive
 
