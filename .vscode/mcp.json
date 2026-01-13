@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sipp": {
+      "command": "node",
+      "args": ["c:\\Users\\randy.britsch\\sipp-mcp-server\\build\\index.js"]
+    }
+  }
+}
