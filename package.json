@@ -13,12 +13,24 @@
   },
   "keywords": [
     "mcp",
+    "model-context-protocol",
     "sipp",
     "sip",
-    "testing"
+    "sip-testing",
+    "voip",
+    "testing",
+    "telecommunications"
   ],
-  "author": "",
+  "author": "Randy Britsch",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/randybritsch/sipp-mcp-server.git"
+  },
+  "homepage": "https://github.com/randybritsch/sipp-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/randybritsch/sipp-mcp-server/issues"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4"
   },
