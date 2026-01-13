@@ -10,6 +10,14 @@ A Model Context Protocol (MCP) server for interacting with SIPp, the SIP protoco
 
 ## Quick Start
 
+### Install from npm
+
+```bash
+npm install -g sipp-mcp-server
+```
+
+### Or install from source
+
 ```bash
 # Clone the repository
 git clone https://github.com/randybritsch/sipp-mcp-server.git
@@ -48,21 +56,9 @@ This MCP server provides tools to:
 
 ## Installation
 
-### Install from npm (recommended)
+If installed globally via npm, the server is automatically available as `sipp-mcp-server`.
 
-```bash
-npm install -g sipp-mcp-server
-```
-
-### Install from source
-
-```bash
-git clone <repository-url>
-cd sipp-mcp-server
-npm install
-npm run build
-npm link
-```
+If installed from source, use `npm link` to make it globally available, or reference the full path to `build/index.js` in your configuration.
 
 ## Setup Instructions
 
@@ -96,6 +92,19 @@ code ~/Library/Application\ Support/Claude/claude_desktop_config.json
 
 Add the following configuration to your `claude_desktop_config.json` file:
 
+**Using global npm installation (recommended)**:
+```json
+{
+  "mcpServers": {
+    "sipp": {
+      "command": "sipp-mcp-server"
+    }
+  }
+}
+```
+
+**Or using local installation**:
+
 **Windows**:
 ```json
 {
@@ -121,7 +130,7 @@ Add the following configuration to your `claude_desktop_config.json` file:
 ```
 
 **Important**: 
-- Replace `YOUR_USERNAME` or the path with your actual absolute path to the project
+- If using local installation, replace `YOUR_USERNAME` or the path with your actual absolute path
 - On Windows, use double backslashes (`\\`) in the JSON file
 - If you have other MCP servers, add the `sipp` entry to the existing `mcpServers` object
 
@@ -172,6 +181,22 @@ The SIPp MCP server can be used with VS Code through GitHub Copilot's agent mode
 3. Make sure the project is built: `npm run build`
 
 #### Step 2: Configure MCP in VS Code
+
+**Using global npm installation (recommended):**
+
+Create `.vscode/mcp.json` in your workspace:
+
+```json
+{
+  "mcpServers": {
+    "sipp": {
+      "command": "sipp-mcp-server"
+    }
+  }
+}
+```
+
+**Or using local installation:**
 
 The MCP configuration file is already created at `.vscode/mcp.json`:
 
